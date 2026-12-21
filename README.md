@@ -91,7 +91,9 @@ My work has spanned three connected areas: Datacom engineering, technical servic
 
 **Network Automation:** Ansible, Netmiko
 
-**Networking and Service Technologies:** Datacom, routing and switching, SD-WAN, enterprise network architecture, DFS and AICC
+**Networking, Security and Infrastructure:** Datacom, routing and switching, SD-WAN, network security, enterprise network architecture, cloud networking and data centre networking
+
+**Enterprise Services and Solutions:** DFS and AICC
 
 **Security and Cryptography Tools:** Network security, post-quantum cryptography, OpenSSL, liboqs, OpenID Connect and OAuth 2.0
 
