@@ -25,9 +25,47 @@ The study examines the use of CRYSTALS-Dilithium (ML-DSA) digital signatures in 
 
 *Dissertation submitted for external examination.*
 
-## Publications
+## Selected Work and Publications
 
-### Design of an Enterprise Network Terminal Security Solution
+The following is a selection of my software projects and published research.
+
+### Projects
+
+#### PQC-MANET Research Lab — Post-Quantum Secure AODV Routing
+
+**[PQC-MANET Research Lab](https://github.com/idrismakr-png/pqc-manet)**
+
+Research-software companion to my MPhil work on energy-aware post-quantum digital signatures for secure Mobile Ad Hoc Network routing. The repository contains a reconstructed INET 4.6.0 AODV integration, ECDSA and ML-DSA-44/65 implementations, a pinned OMNeT++/INET build environment, simulation configurations, security tests and analysis tools.
+
+The build and representative smoke tests passed, and the automated campaign completed 512 network simulations (390 authenticated, 110 unsigned and 12 supplementary high-bandwidth runs), with analysis outputs and figures generated. The repository documents the reconstruction assumptions and its limitations; the MPhil manuscript submitted for external examination remains unchanged.
+
+#### PQC Migration Evaluation
+
+**[PQC Migration Evaluation](https://github.com/idrismakr-png/pqc-migrate-eval)**
+
+*Hackathon Project | micro1 Eval Hackathon 2026*
+
+Developed for the micro1 Eval Hackathon 2026, this project explores how effectively AI systems can develop enterprise post-quantum cryptography migration plans. It includes an eight-task evaluation suite and deterministic grading criteria to assess whether proposed plans account for technical, operational and organisational constraints.
+
+#### ABU-SSO — University Single Sign-On
+
+**[ABU-SSO: University Single Sign-On](https://github.com/idrismakr-png/abu-sso)**
+
+*Advanced Software Engineering | MPhil Coursework*
+
+An academic software-engineering prototype implementing a central identity provider and six independently deployed campus application clients using OpenID Connect, OAuth 2.0 Authorization Code Flow and PKCE. It is a research/coursework prototype, not an official university-operated identity service.
+
+#### Credit Card Fraud Detection
+
+**[Credit Card Fraud Detection](https://github.com/idrismakr-png/credit-card-fraud-detection)**
+
+*Machine Learning | MPhil Coursework*
+
+An academic machine-learning project comparing Logistic Regression, Decision Tree and Support Vector Machine classifiers for highly imbalanced credit-card transaction data, using cross-validation and fraud-focused evaluation metrics.
+
+### Published Research
+
+#### Design of an Enterprise Network Terminal Security Solution
 
 **Muhammad Idris Abubakar**, Ajayi Ore-Ofe, Abubakar Umar, Ibrahim Ibrahim, Lawal Abdulwahab Olugbenga, and Ajikanle Abdulbasit Abiola.
 
@@ -36,40 +74,6 @@ The study examines the use of CRYSTALS-Dilithium (ML-DSA) digital signatures in 
 [Read the published paper](https://doi.org/10.26740/vubeta.v2i3.39105)
 
 The paper presents an enterprise network terminal security architecture focused on protecting network endpoints and critical data-centre resources through layered VPN encryption, terminal security classification and additional endpoint protection measures.
-
-## Selected Projects
-
-### PQC-MANET Research Lab — Post-Quantum Secure AODV Routing
-
-**[PQC-MANET Research Lab](https://github.com/idrismakr-png/pqc-manet)**
-
-Research-software companion to my MPhil work on energy-aware post-quantum digital signatures for secure Mobile Ad Hoc Network routing. The repository contains a reconstructed INET 4.6.0 AODV integration, ECDSA and ML-DSA-44/65 implementations, a pinned OMNeT++/INET build environment, simulation configurations, security tests and analysis tools.
-
-The build and representative smoke tests passed, and the automated campaign completed 512 network simulations (390 authenticated, 110 unsigned and 12 supplementary high-bandwidth runs), with analysis outputs and figures generated. The repository documents the reconstruction assumptions and its limitations; the MPhil manuscript submitted for external examination remains unchanged.
-
-### PQC Migration Evaluation
-
-**[PQC Migration Evaluation](https://github.com/idrismakr-png/pqc-migrate-eval)**
-
-*micro1 Eval Hackathon 2026*
-
-An exploratory evaluation of AI-assisted enterprise post-quantum cryptography migration planning. The project uses an eight-task evaluation suite and deterministic grading rules to assess whether generated migration plans respect technical, operational and organisational constraints.
-
-### ABU-SSO — University Single Sign-On
-
-**[ABU-SSO: University Single Sign-On](https://github.com/idrismakr-png/abu-sso)**
-
-*Advanced Software Engineering | MPhil Coursework*
-
-An academic software-engineering prototype implementing a central identity provider and six independently deployed campus application clients using OpenID Connect, OAuth 2.0 Authorization Code Flow and PKCE. It is a research/coursework prototype, not an official university-operated identity service.
-
-### Credit Card Fraud Detection
-
-**[Credit Card Fraud Detection](https://github.com/idrismakr-png/credit-card-fraud-detection)**
-
-*Machine Learning | MPhil Coursework*
-
-An academic machine-learning project comparing Logistic Regression, Decision Tree and Support Vector Machine classifiers for highly imbalanced credit-card transaction data, using cross-validation and fraud-focused evaluation metrics.
 
 ## Professional Experience
 
