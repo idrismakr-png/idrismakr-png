@@ -83,13 +83,13 @@ My work has spanned three connected areas: Datacom engineering, technical servic
 
 ## Programming and Tools
 
-**Programming:** Python
+**Programming:** Python, Fortran
 
-**Scripting and Operating Systems:** Bash scripting on Ubuntu/Linux
+**Scripting:** Bash (Ubuntu/Linux), PowerShell
 
 **Network Simulation and Emulation:** OMNeT++, INET Framework, Huawei eNSP and Cisco Packet Tracer
 
-**Network Automation Tools:** Ansible, Netmiko and NAPALM
+**Network Automation:** Ansible, Netmiko
 
 **Networking and Service Technologies:** Datacom, routing and switching, SD-WAN, enterprise network architecture, DFS and AICC
 
