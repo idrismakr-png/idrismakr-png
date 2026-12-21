@@ -95,7 +95,7 @@ My work has spanned three connected areas: Datacom engineering, technical servic
 
 **Enterprise Services and Solutions:** DFS and AICC
 
-**Security and Cryptography Tools:** Network security, post-quantum cryptography, OpenSSL, liboqs, OpenID Connect and OAuth 2.0
+**Cybersecurity and Cryptography:** Post-quantum cryptography, OpenSSL, liboqs, OpenID Connect and OAuth 2.0
 
 **Technical Service and Knowledge Tools:** Technical service management, knowledge management, engineer onboarding, technical training and mentoring
 
