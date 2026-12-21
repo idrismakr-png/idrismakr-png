@@ -1,24 +1,17 @@
 # Idris Muhammad Abubakar
 
-**Enterprise Networking and Cybersecurity | Post-Quantum Cryptography | Secure and Resilient Networks**
+**Enterprise Networking & Datacom | Technical Service Management | DFS and AICC Solutions | Post-Quantum Network Security**
 
-I am an enterprise networking and cybersecurity professional with over six years of experience in Huawei Enterprise Business Group, supporting enterprise networking, service operations and technology engagements across Sub-Saharan Africa. My professional work combines network technologies, enterprise service delivery, security architecture and technical engagement.
+I work in Huawei Enterprise Business Group, where my experience has covered Datacom engineering, technical service management and enterprise product solutions, particularly DFS and AICC. I have also taken on work that helps teams share knowledge and build technical capability: onboarding, knowledge management, teaching and mentoring engineers across East, West and Southern Africa.
 
-My academic and research interests span computer networks, network security, post-quantum cryptography, secure network architectures, adaptive routing and resilient communication systems. My MPhil research investigates the integration and performance evaluation of post-quantum digital signatures in secure Mobile Ad Hoc Network (MANET) routing.
-
-I am particularly interested in advancing secure, efficient and resilient network infrastructures, including the practical deployment of quantum-resistant cryptography in resource-constrained and mobile networks.
+My academic work is in computer engineering and network security. I am interested in how secure network technologies can be made practical in real operating environments, especially where devices are mobile or have limited resources. My MPhil research, for example, looks at the use of post-quantum digital signatures in Mobile Ad Hoc Network (MANET) routing.
 
 ## Research Interests
 
-- **Network Security and Cybersecurity:** Network threat modelling, intrusion detection and prevention, secure network architecture, authentication, access control and network resilience.
-- **Post-Quantum Cryptography:** Practical PQC deployment, quantum-resistant network protocols, cryptographic migration and crypto-agility.
-- **Wireless and Mobile Networks:** Mobile Ad Hoc Networks (MANETs), wireless sensor networks, mobile wireless networks and Internet of Things (IoT) communications.
-- **Routing Protocols and Network Optimisation:** Secure and adaptive routing, energy-aware routing, Quality of Service (QoS) and resource-efficient communication.
-- **Network Architecture and Infrastructure:** Enterprise network design, software-defined networking (SDN), network virtualisation, network automation and network management.
-- **Resilient and Distributed Systems:** Fault-tolerant communication, adaptive systems, distributed network services and dependable infrastructure.
-- **Cloud, Edge and IoT Networking:** Secure connectivity, edge computing, resource-constrained devices and distributed network architectures.
-- **Network Performance and Modelling:** Simulation-based evaluation, protocol benchmarking, traffic analysis, latency, throughput, energy efficiency and scalability.
-- **AI and Machine Learning for Networks:** Intelligent network monitoring, anomaly detection, traffic classification and adaptive network optimisation.
+- **Post-quantum cryptography:** Practical deployment, cryptographic migration and crypto-agility in networked systems.
+- **Network security and resilience:** Secure routing, authentication, access control and dependable enterprise networks.
+- **Mobile, wireless and IoT networks:** MANETs, resource-constrained devices and reliable communication in changing network conditions.
+- **Network performance:** Routing overhead, latency, throughput, energy use and simulation-based protocol evaluation.
 
 ## Research Background
 
@@ -28,7 +21,7 @@ I am particularly interested in advancing secure, efficient and resilient networ
 
 **Research title:** Development and Performance Evaluation of an Energy-Aware Post-Quantum Digital Signature Framework for Secure Routing Protocols in Mobile Ad Hoc Networks (MANETs).
 
-The research investigates the integration of CRYSTALS-Dilithium (ML-DSA) digital signatures into MANET routing, with ECDSA as a conventional cryptographic baseline. It evaluates routing performance, cryptographic overhead and energy consumption using C++, liboqs, OpenSSL, OMNeT++ and the INET Framework.
+The study examines the use of CRYSTALS-Dilithium (ML-DSA) digital signatures in MANET routing, using ECDSA as a conventional cryptographic baseline. It evaluates the effects on routing performance, cryptographic overhead and energy consumption. The research implementation uses OMNeT++, the INET Framework, liboqs and OpenSSL.
 
 *Dissertation submitted for external examination.*
 
@@ -78,17 +71,30 @@ An academic software-engineering prototype implementing a central identity provi
 
 An academic machine-learning project comparing Logistic Regression, Decision Tree and Support Vector Machine classifiers for highly imbalanced credit-card transaction data, using cross-validation and fraud-focused evaluation metrics.
 
-## Technical Skills and Tools
+## Professional Experience
 
-**Programming:** Python, C++
+**Huawei Enterprise Business Group**
 
-**Networking and Security:** Enterprise Networking, Network Security, SD-WAN, Post-Quantum Cryptography, OpenID Connect, OAuth 2.0
+My work has spanned three connected areas: Datacom engineering, technical service management, and enterprise product solutions, with particular involvement in DFS and AICC. Alongside technical and service responsibilities, I have contributed to knowledge management, engineer onboarding, technical teaching and mentoring across East, West and Southern Africa.
 
-**Research and Simulation:** OMNeT++, INET Framework, liboqs, OpenSSL
+## Technical Skills
 
-**Systems and Development:** Linux, FastAPI, SQLAlchemy, PostgreSQL
+**Programming:** Python
 
-**Machine Learning:** scikit-learn, model evaluation, classification and imbalanced learning
+**Enterprise Networking:** Datacom, enterprise networking, routing and switching, SD-WAN, network architecture
+
+**Technical Services and Solutions:** Technical service management, DFS, AICC, knowledge management, onboarding, technical training and mentoring
+
+**Security:** Network security, post-quantum cryptography, OpenID Connect and OAuth 2.0
+
+**Research Tools:** OMNeT++, INET Framework, liboqs, OpenSSL and Linux
+
+## Certifications
+
+- **HCSP** — Huawei Certified Solution Professional (Services & AICC)
+- **HCIE** — Huawei Certified ICT Expert (Datacom)
+- **HCIP** — Huawei Certified ICT Professional (IoT and Cloud)
+- **HCIA** — Huawei Certified ICT Associate (Security and Storage)
 
 ## Academic Background
 
@@ -97,23 +103,9 @@ An academic machine-learning project comparing Logistic Regression, Decision Tre
 - **MBA Finance and Investment:** Ahmadu Bello University, Zaria.
 - **B.Eng Electrical Engineering:** Ahmadu Bello University, Zaria. Second Class Upper.
 
-## Professional Experience
+## Doctoral Research Direction
 
-**Huawei Enterprise Business Group**
-
-Enterprise service management, sales and revenue operations, enterprise networking and technology engagements across Sub-Saharan Africa.
-
-Professional experience includes mentoring and training more than 50 engineers across the region.
-
-## Certifications
-
-- Huawei Certified ICT Expert (HCIE), Datacom
-- Huawei Service Certification Professional (HSCP), DFS, Fintech and AICC
-- Project Management
-
-## Current Research Direction
-
-Exploring doctoral research opportunities in practical post-quantum cryptography deployment, adaptive security, energy-aware secure routing, network resilience and advanced wireless communication systems.
+I am developing a research direction around adaptive, energy-aware and lightweight post-quantum security for routing in mobile wireless-powered ad hoc networks. I am particularly interested in making quantum-resistant security workable under the energy and mobility constraints of wireless networks.
 
 ## Connect
 
