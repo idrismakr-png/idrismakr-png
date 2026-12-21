@@ -81,17 +81,21 @@ The paper presents an enterprise network terminal security architecture focused 
 
 My work has spanned three connected areas: Datacom engineering, technical service management, and enterprise product solutions, with particular involvement in DFS and AICC. Alongside technical and service responsibilities, I have contributed to knowledge management, engineer onboarding, technical teaching and mentoring across East, West and Southern Africa.
 
-## Technical Skills
+## Programming and Tools
 
 **Programming:** Python
 
-**Enterprise Networking:** Datacom, enterprise networking, routing and switching, SD-WAN, network architecture
+**Scripting and Operating Systems:** Bash scripting on Ubuntu/Linux
 
-**Technical Services and Solutions:** Technical service management, DFS, AICC, knowledge management, onboarding, technical training and mentoring
+**Network Simulation and Emulation:** OMNeT++, INET Framework, Huawei eNSP and Cisco Packet Tracer
 
-**Security:** Network security, post-quantum cryptography, OpenID Connect and OAuth 2.0
+**Network Automation Tools:** Ansible, Netmiko and NAPALM
 
-**Research Tools:** OMNeT++, INET Framework, liboqs, OpenSSL and Linux
+**Networking and Service Technologies:** Datacom, routing and switching, SD-WAN, enterprise network architecture, DFS and AICC
+
+**Security and Cryptography Tools:** Network security, post-quantum cryptography, OpenSSL, liboqs, OpenID Connect and OAuth 2.0
+
+**Technical Service and Knowledge Tools:** Technical service management, knowledge management, engineer onboarding, technical training and mentoring
 
 ## Certifications
 
