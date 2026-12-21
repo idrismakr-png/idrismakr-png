@@ -108,10 +108,10 @@ My work has spanned three connected areas: Datacom engineering, technical servic
 
 ## Academic Background
 
-- **MPhil Computer Engineering:** Ahmadu Bello University, Zaria. Dissertation submitted for external examination.
-- **Master of Information Technology (Network Technology):** Ahmadu Bello University, Zaria.
-- **MBA Finance and Investment:** Ahmadu Bello University, Zaria.
-- **B.Eng Electrical Engineering:** Ahmadu Bello University, Zaria. Second Class Upper.
+- **MPhil Computer Engineering:** Ahmadu Bello University, Zaria. Current CGPA: **4.25/5.00** (first semester); final result pending. Dissertation submitted for external examination.
+- **Master of Information Technology (Network Technology):** Ahmadu Bello University, Zaria. CGPA: **4.55/5.00**.
+- **MBA Finance and Investment:** Ahmadu Bello University, Zaria. CGPA: **4.55/5.00**.
+- **B.Eng Electrical Engineering:** Ahmadu Bello University, Zaria. CGPA: **3.64/5.00** (Second Class Upper).
 
 ## Doctoral Research Direction
 
