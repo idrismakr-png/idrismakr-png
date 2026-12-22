@@ -87,7 +87,7 @@ I have been responsible for departmental knowledge management and for helping ne
 
 ## Programming and Tools
 
-**Programming:** Python, Fortran
+**Programming:** Python, Fortran, C++
 
 **Scripting:** Bash (Ubuntu/Linux), PowerShell
 
