@@ -81,6 +81,10 @@ The paper presents an enterprise network terminal security architecture focused 
 
 My work has spanned three connected areas: Datacom engineering, technical service management, and enterprise product solutions, with particular involvement in DFS and AICC. Alongside technical and service responsibilities, I have contributed to knowledge management, engineer onboarding, technical teaching and mentoring across East, West and Southern Africa.
 
+### Leadership, Mentoring, Training & Knowledge Management
+
+I have been responsible for departmental knowledge management and for helping new employees settle into their roles through onboarding, guidance and mentoring. I have personally mentored approximately 20 service managers and facilitated training for around 50 engineers across Sub-Saharan Africa. I also continue to deliver training and share practical knowledge with both new and existing employees across the region.
+
 ## Programming and Tools
 
 **Programming:** Python, Fortran
