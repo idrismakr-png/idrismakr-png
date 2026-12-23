@@ -91,7 +91,7 @@ I have been responsible for departmental knowledge management and for helping ne
 
 **Scripting:** Bash (Ubuntu/Linux), PowerShell
 
-**Network Simulation and Emulation:** OMNeT++, INET Framework, Huawei eNSP and Cisco Packet Tracer
+**Network Simulation and Emulation:** MATLAB, OMNeT++, INET Framework, Huawei eNSP and Cisco Packet Tracer
 
 **Network Automation:** Ansible, Netmiko
 
