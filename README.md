@@ -1,10 +1,8 @@
 # Idris Muhammad Abubakar
 
-**Enterprise Networking & Datacom | Technical Service Management | DFS and AICC Solutions | Post-Quantum Network Security**
+**Enterprise Networking & Datacom | Technical Service Management | Post-Quantum Network Security**
 
-I work in Huawei Enterprise Business Group, where my experience has covered Datacom engineering, technical service management and enterprise product solutions, particularly DFS and AICC. I have also taken on work that helps teams share knowledge and build technical capability: onboarding, knowledge management, teaching and mentoring engineers across East, West and Southern Africa.
-
-My academic work is in computer engineering and network security. I am interested in how secure network technologies can be made practical in real operating environments, especially where devices are mobile or have limited resources. My MPhil research, for example, looks at the use of post-quantum digital signatures in Mobile Ad Hoc Network (MANET) routing.
+Enterprise networking and Datacom professional at Huawei, with experience across technical service management and enterprise solutions in DFS and AICC. I also research practical post-quantum security for mobile ad hoc networks.
 
 ## Research Interests
 
