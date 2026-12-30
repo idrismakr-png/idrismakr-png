@@ -75,13 +75,40 @@ The paper presents an enterprise network terminal security architecture focused 
 
 ## Professional Experience
 
-**Huawei Enterprise Business Group**
+### Huawei Technologies | Southern Africa Region
 
-My work has spanned three connected areas: Datacom engineering, technical service management, and enterprise product solutions, with particular involvement in DFS and AICC. Alongside technical and service responsibilities, I have contributed to knowledge management, engineer onboarding, technical teaching and mentoring across East, West and Southern Africa.
+**Solutions Consulting Manager**  
+*Service & Software Solution Sales Department | Sub-Saharan Africa*  
+**February 2026 – Present**
 
-### Leadership, Mentoring, Training & Knowledge Management
+- Deliver executive briefings to CTOs, CIOs and CFOs on enterprise infrastructure roadmaps; delivered 20+ briefings with a 90% buy-in rate.
+- Lead end-to-end proof-of-concept engagements, coordinating developers, IT managers and internal engineering teams from scoping through production sign-off.
+- Bring competitive and customer insights from 15+ enterprise accounts to Product and Engineering teams to inform solution proposals and positioning.
+- Manage RFP/RFI submissions and regional forecasting, including 20+ submissions with 100% on-time delivery and 95% territory forecast accuracy.
+- Develop service and infrastructure proposals for major enterprise tenders; proposals for eight major tenders contributed to $12M in contract awards.
 
-I have been responsible for departmental knowledge management and for helping new employees settle into their roles through onboarding, guidance and mentoring. I have personally mentored approximately 20 service managers and facilitated training for around 50 engineers across Sub-Saharan Africa. I also continue to deliver training and share practical knowledge with both new and existing employees across the region.
+**Regional Service Manager**  
+*Enterprise Delivery & Service Department | Sub-Saharan Africa*  
+**February 2024 – January 2026**
+
+- Managed service delivery and account health across 15+ enterprise accounts, protecting more than $5M in annual recurring revenue and retaining 100% of renewals in 2024 and 2025.
+- Oversaw customer delivery from kick-off and onboarding through adoption, SLA reviews and renewals, using health scoring, churn playbooks and early adoption tracking.
+- Led quarterly and weekly business reviews with senior customer stakeholders, helping sustain 98% CSAT across 10+ key accounts.
+- Coordinated Sales, Support, Engineering, Delivery and Finance to resolve service blockers, assign risks and maintain clear handovers.
+- Closed three renewals with 20% scope expansion by connecting SLA and adoption measures to commercial terms.
+- Shared customer feedback with Product and Engineering teams to inform documentation and roadmap improvements and reduce repeat escalations.
+- Trained 25+ channel partners using technical playbooks, contributing to a 30% increase in partner-led deal registrations.
+
+**Regional Service Engineer (Datacom)**  
+*Enterprise Professional Service Department | Sub-Saharan Africa*  
+**December 2019 – January 2024**
+
+- Deployed and supported routing, switching, SD-WAN, MPLS, VPN and data-centre environments for 20+ enterprise accounts, maintaining 99.9% availability.
+- Handled escalations across eight countries and achieved 110% of resolution KPIs; supported three major renewals through root-cause fixes.
+- Led technical briefings and post-incident reviews with CTOs and engineering leads, translating root causes into follow-up corrective actions.
+- Worked with remote engineering, delivery and account teams on incident resolution, rollouts and service commitments.
+- Developed standardised runbooks and troubleshooting guides from field cases across Southern Africa, reducing MTTR by 30% and first-time fix failures by 25%.
+- Automated network diagnostics and deployment tasks with Python and Bash, and trained 80+ engineers and partner staff in troubleshooting and escalation handling.
 
 ## Programming and Tools
 
